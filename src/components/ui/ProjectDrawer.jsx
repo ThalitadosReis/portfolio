@@ -24,7 +24,7 @@ export default function ProjectDrawer({ project, num, defaultOpen = false }) {
             setOpen((v) => !v);
             setOpened(true);
           }}
-          className="col-span-3 grid grid-cols-subgrid items-center gap-x-4 md:gap-x-6 w-full text-left bg-transparent border-0 p-0 text-inherit cursor-pointer"
+          className="col-span-3 grid grid-cols-subgrid items-start gap-x-4 md:gap-x-6 w-full text-left bg-transparent border-0 p-0 text-inherit cursor-pointer"
         >
           <span className="font-serif italic text-[22px] text-mute leading-none">
             {num}

@@ -26,7 +26,8 @@ export default function Project() {
         }
       />
 
-      <div className="border-b border-rule">
+      {/* the heading block already has its rule above: no second line over the first row */}
+      <div className="border-b border-rule [&>:first-child>div]:border-t-0">
         {projects.map((p, i) => (
           <ProjectDrawer
             key={p.title}
