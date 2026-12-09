@@ -21,7 +21,8 @@ export const de = {
   },
   projects: {
     eyebrow: "Projekte",
-    title: "Ausgewählte Arbeiten",
+    title: "Was ich gebaut habe",
+    selected: "Ausgewählte Arbeiten",
     imageAlt: "Screenshot von",
     caseStudy: "Fallstudie",
     liveDemo: "Live-Demo",

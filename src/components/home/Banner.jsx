@@ -13,7 +13,8 @@ export default function Banner() {
       className="relative flex flex-col justify-between px-6 sm:px-14 pt-20 sm:pt-24 pb-8 sm:pb-14 min-h-svh"
       id="home"
     >
-      <div className="flex flex-wrap items-end justify-between gap-x-14 gap-y-4 border-b border-rule pb-3.5 text-[12px] text-ink-2">
+      {/* info row: hidden on phones, one row from sm up with contact pushed right */}
+      <div className="hidden sm:flex sm:flex-wrap sm:items-end sm:justify-between gap-x-14 gap-y-4 border-b border-rule pb-3.5 text-[12px] text-ink-2">
         <div className="flex flex-wrap gap-x-14 gap-y-3">
           <div className="flex flex-col gap-1">
             <span className="text-xs tracking-[0.14em] uppercase text-mute">

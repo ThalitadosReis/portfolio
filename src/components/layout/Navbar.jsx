@@ -46,7 +46,7 @@ export default function Navbar() {
           <span>{t.banner.available}</span>
         </div>
 
-        {/* nav links + lang toggle */}
+        {/* nav links (from sm up) + lang toggle */}
         <nav className="flex items-center gap-3 sm:gap-[22px]">
           {navItems.map((item) => (
             <a

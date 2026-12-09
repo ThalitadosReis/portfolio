@@ -17,14 +17,14 @@ export default function HeroIndex() {
   return (
     <div>
       <div className="flex items-baseline justify-between border-b border-rule pb-2.5 font-mono text-xs uppercase tracking-[0.14em] text-mute">
-        <span>{t.nav.projects}</span>
+        <span>{t.projects.selected}</span>
         <span>{String(projects.length).padStart(2, "0")}</span>
       </div>
       <ul className="m-0 grid list-none grid-cols-1 p-0 md:grid-cols-3 md:gap-x-10">
         {projects.map((p, i) => (
           <li
             key={p.title}
-            className="relative border-b border-rule md:border-b-0"
+            className="relative border-b border-rule last:border-b-0 md:border-b-0"
           >
             {/* the project's colour draws in from the left */}
             <span
