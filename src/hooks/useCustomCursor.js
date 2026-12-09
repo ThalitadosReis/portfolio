@@ -16,11 +16,10 @@ export function useCustomCursor() {
       width: "28px",
       height: "28px",
       borderRadius: "50%",
-      background: "#1a1a1a",
+      background: "rgba(224, 146, 118, 0.42)",
       pointerEvents: "none",
       zIndex: "9999",
       transform: "translate(-50%, -50%)",
-      mixBlendMode: "difference",
       transition: "width .18s ease, height .18s ease, opacity .2s",
       opacity: "0",
     });

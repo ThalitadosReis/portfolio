@@ -8,6 +8,12 @@
   --mute: #6b6560;
   --rule: #c4bfb5;
   --rule-strong: rgba(22, 22, 22, 0.34);
+  --accent: #a94a34;
+}
+
+/* the site's strong ease-out; overrides Tailwind's default so `ease-out` and var(--ease-out) are the same curve */
+@theme static {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 @theme inline {
@@ -18,16 +24,14 @@
   --color-mute: var(--mute);
   --color-rule: var(--rule);
   --color-rule-strong: var(--rule-strong);
-  --color-photo-bg: var(--photo-bg);
-  --color-topbar-bg: var(--topbar-bg);
+  --color-accent: var(--accent);
 
   --font-serif: "Instrument Serif", "Times New Roman", serif;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter Variable", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 
 @layer base {
-
   html,
   body {
     background: var(--bg);
@@ -58,14 +62,19 @@
   }
 }
 
+/* hide the system cursor everywhere (html, body and every element) while the custom one is active */
+html:has(body.cursor-on),
 body.cursor-on,
-body.cursor-on * {
+body.cursor-on *,
+body.cursor-on *::before,
+body.cursor-on *::after {
   cursor: none !important;
 }
 
 .nav-link {
   position: relative;
-  padding: 6px 0;
+  padding: 14px 0;
+  margin: -8px 0;
   transition: color 0.2s;
 }
 
@@ -73,10 +82,10 @@ body.cursor-on * {
   content: "";
   position: absolute;
   left: 0;
-  bottom: 0;
+  bottom: 8px;
   height: 1px;
   width: 0;
-  background: var(--ink);
+  background: var(--accent);
   transition: width 0.35s ease;
 }
 

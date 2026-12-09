@@ -1,7 +1,8 @@
 import { useLang } from "../../i18n/LangContext.jsx";
 
+// Cloudinary resizes to 600px wide (2x the displayed size) and picks the best format
 const image =
-  "https://res.cloudinary.com/douen1dwv/image/upload/v1771245425/default/profile-picture.jpg";
+  "https://res.cloudinary.com/douen1dwv/image/upload/f_auto,q_auto,w_600,c_limit/v1771245425/default/profile-picture.jpg";
 
 export default function ProfilePhoto({ className = "" }) {
   const { t } = useLang();
@@ -13,8 +14,7 @@ export default function ProfilePhoto({ className = "" }) {
       <img
         src={image}
         alt={t.banner.profileAlt}
-        loading="eager"
-        fetchPriority="high"
+        loading="lazy"
         decoding="async"
         width={252}
         height={335}

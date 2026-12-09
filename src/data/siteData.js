@@ -1,4 +1,4 @@
-const email = "dosreistha@gmail.com";
+const email = "hello@thalitadosreis.ch";
 
 export const siteData = {
   name: "Thalita dos Reis",

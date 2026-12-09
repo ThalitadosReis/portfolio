@@ -1,4 +1,9 @@
 export const de = {
+  meta: {
+    title: "Thalita dos Reis | Full-Stack-Entwicklerin Portfolio",
+    description:
+      "Portfolio von Thalita dos Reis mit Webentwicklungsprojekten und Fähigkeiten.",
+  },
   nav: {
     projects: "Projekte",
     about: "Über",
@@ -11,19 +16,28 @@ export const de = {
     based: "Wohnhaft in",
     description: "Ich baue durchdachte digitale Erlebnisse",
     specialization: "mit React, Node und einer Gastfreundschafts-Haltung.",
-    profileAlt: "Profil",
+    profileAlt: "Porträt von Thalita dos Reis",
+    roleLabel: "Rolle",
   },
   projects: {
     eyebrow: "Projekte",
     title: "Ausgewählte Arbeiten",
+    imageAlt: "Screenshot von",
+    caseStudy: "Fallstudie",
+    liveDemo: "Live-Demo",
+    sourceCode: "Quellcode",
+    moreOnGithub: "Mehr auf GitHub",
   },
   about: {
     eyebrow: "Über mich",
     title: "Vom Gastgewerbe zum Full-Stack-Bildschirm.",
     paragraph1:
-      "Ich bin Thalita, Junior Full-Stack Entwicklerin aus Lenzburg, und entwickle gern durchdachte digitale Erlebnisse mit React und JavaScript. Mich reizt es, Ideen in klare, benutzerfreundliche Produkte zu verwandeln, die stimmig und sauber umgesetzt sind.",
+      "Ich bin Thalita, Junior Full-Stack Entwicklerin aus Lenzburg. Ich baue Web-Apps mit React, Node und MongoDB, von Online-Shops und Admin-Bereichen bis zu Websites für lokale Betriebe.",
     paragraph2:
-      "Vor meinem Wechsel in die Tech-Welt habe ich im Gastgewerbe gearbeitet. Diese Erfahrung prägt bis heute, wie ich kommuniziere, im Team arbeite und über die Menschen nachdenke, die meine Produkte nutzen. Ich suche Projekte und Teams, in denen ich weiter lernen, sorgfältig beitragen und als Entwicklerin wachsen kann.",
+      "Vor meinem Wechsel in die Tech-Welt habe ich im Gastgewerbe gearbeitet. Diese Erfahrung prägt bis heute, wie ich kommuniziere, im Team arbeite und über die Menschen nachdenke, die meine Produkte nutzen. Zusätzlich studiere ich berufsbegleitend Business Information Technology an der FHNW, was meine Webarbeit um Python und eine betriebswirtschaftliche Perspektive ergänzt. Ich suche Projekte und Teams, in denen ich weiter lernen, sorgfältig beitragen und als Entwicklerin wachsen kann.",
+    nameLabel: "Name",
+    studyingLabel: "Studium",
+    studyingValue: "BSc Business Information Technology, FHNW",
     languagesLabel: "Sprachen",
     openToLabel: "Offen für",
     openToValue: "Junior-Rollen · Freelance · Remote",
@@ -31,20 +45,11 @@ export const de = {
   },
   contact: {
     eyebrow: "Kontakt",
-    title: "Kontakt aufnehmen",
     line1: "Lass uns etwas",
     line2: "bauen.",
     sub: "Offen für Junior-Positionen, Freelance-Aufträge und Kooperationen in der Schweiz und remote.",
     sendEmail: "E-Mail senden",
-    pageLabel: "Kontakt",
-    pageDescription:
-      "Ob du ein Projekt im Sinn hast, eine Frage stellen möchtest oder einfach Hallo sagen willst — ich freue mich von dir zu hören.",
-    cardTitle: "Aktuell offen",
-    cardDescription:
-      "Verfügbar für Junior Full-Stack-Rollen, Projektarbeit und Produkt-Kollaborationen mit Teams, die durchdachte und nutzerorientierte Erlebnisse bauen.",
-    stackTitle: "Mein Stack",
-    socialTitle: "Oder erreiche mich auf",
-    email: "E-Mail senden",
-    emailAria: "E-Mail senden",
+    copied: "Kopiert",
+    copyHint: "Zum Kopieren klicken",
   },
 };

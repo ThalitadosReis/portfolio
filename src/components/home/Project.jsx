@@ -10,7 +10,7 @@ export default function Project() {
   const projects = getLocalizedProjects(lang);
 
   return (
-    <section id="work" className="px-6 sm:px-14 py-20 sm:py-28">
+    <section id="work" className="px-6 sm:px-14 py-16 sm:py-20">
       <SectionHeading
         label={`01 / ${t.projects.eyebrow}`}
         title={t.projects.title}
@@ -19,9 +19,9 @@ export default function Project() {
             href={siteData.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 hover:text-ink transition-colors duration-200"
+            className="relative before:absolute before:-inset-x-2 before:-inset-y-3 before:content-[''] inline-flex items-center gap-1 hover:text-accent transition-colors duration-200"
           >
-            More on GitHub <ArrowUpRightIcon size={10} />
+            {t.projects.moreOnGithub} <ArrowUpRightIcon size={10} />
           </a>
         }
       />
@@ -32,6 +32,7 @@ export default function Project() {
             key={p.title}
             project={p}
             num={String(i + 1).padStart(2, "0")}
+            defaultOpen={i === 0}
           />
         ))}
       </div>
