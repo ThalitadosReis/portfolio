@@ -1,4 +1,9 @@
 export const en = {
+  meta: {
+    title: "Thalita dos Reis | Full-Stack Developer Portfolio",
+    description:
+      "Portfolio of Thalita dos Reis, showcasing web development projects and skills.",
+  },
   nav: {
     projects: "Projects",
     about: "About",
@@ -11,19 +16,28 @@ export const en = {
     based: "Based in",
     description: "I build thoughtful digital experiences",
     specialization: "with React, Node and a hospitality mindset.",
-    profileAlt: "Profile",
+    profileAlt: "Portrait of Thalita dos Reis",
+    roleLabel: "Role",
   },
   projects: {
     eyebrow: "Projects",
     title: "Selected work",
+    imageAlt: "Screenshot of",
+    caseStudy: "Case study",
+    liveDemo: "Live demo",
+    sourceCode: "Source code",
+    moreOnGithub: "More on GitHub",
   },
   about: {
     eyebrow: "About",
     title: "From hospitality floors to full-stack screens.",
     paragraph1:
-      "I'm Thalita, a junior full-stack developer based in Lenzburg who enjoys building thoughtful digital experiences with React and JavaScript. I like turning ideas into clear, usable products that feel polished and intuitive.",
+      "I'm Thalita, a junior full-stack developer based in Lenzburg. I build web apps with React, Node and MongoDB, from online shops and admin consoles to websites for local businesses.",
     paragraph2:
-      "Before tech, I worked in hospitality, which shaped how I collaborate, communicate, and think about the people using what I build. I'm looking for projects and teams where I can keep learning, contribute with care, and grow as a developer.",
+      "Before tech, I worked in hospitality, which shaped how I collaborate, communicate, and think about the people using what I build. I'm now also studying Business Information Technology part-time at FHNW, which adds Python and a business perspective to my web work. I'm looking for projects and teams where I can keep learning, contribute with care, and grow as a developer.",
+    nameLabel: "Name",
+    studyingLabel: "Studying",
+    studyingValue: "BSc Business Information Technology, FHNW",
     languagesLabel: "Languages",
     openToLabel: "Open to",
     openToValue: "Junior roles · Freelance · Remote",
@@ -31,20 +45,11 @@ export const en = {
   },
   contact: {
     eyebrow: "Contact",
-    title: "Get in touch",
     line1: "Let's build",
     line2: "something.",
     sub: "Open to junior roles, freelance briefs and collaborations across Switzerland and remote.",
     sendEmail: "Send an email",
-    pageLabel: "Contact",
-    pageDescription:
-      "Whether you have a project in mind, a question to ask, or just want to say hello — I'd love to hear from you.",
-    cardTitle: "Currently open",
-    cardDescription:
-      "Available for junior full-stack roles, contract work, and product collaborations with teams building polished, user-focused experiences.",
-    stackTitle: "My stack",
-    socialTitle: "Or reach me on",
-    email: "Send an email",
-    emailAria: "Send email",
+    copied: "Copied",
+    copyHint: "Click to copy",
   },
 };
