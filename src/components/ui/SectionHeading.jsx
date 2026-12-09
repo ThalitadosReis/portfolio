@@ -1,4 +1,4 @@
-import Reveal from "../Reveal.jsx";
+import Reveal from "../motion/Reveal.jsx";
 
 export default function SectionHeading({
   label,

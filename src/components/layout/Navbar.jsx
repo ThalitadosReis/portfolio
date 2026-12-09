@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useLang } from "../i18n/LangContext.jsx";
+import { useLang } from "../../i18n/LangContext.jsx";
 
 function smoothTo(id) {
   const el = document.getElementById(id);
@@ -37,10 +37,10 @@ export default function Navbar() {
       id="topbar"
       className="fixed inset-x-0 top-0 z-50 bg-bg transition-[border-color,padding] duration-300 border-b border-transparent"
     >
-      <div className="flex items-center justify-between px-5 sm:px-14 py-3 sm:py-4 font-mono text-[11px] tracking-[0.02em]">
+      <div className="flex items-center justify-between px-5 sm:px-14 py-3 sm:py-4 font-mono text-xs tracking-[0.02em]">
         <div className="flex items-center gap-2.5 text-ink">
           <span className="relative flex h-[7px] w-[7px]">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-700 opacity-75 [animation-duration:1.2s]" />
+            <span className="absolute inline-flex h-full w-full animate-ping motion-reduce:animate-none rounded-full bg-green-700 opacity-75 [animation-duration:1.2s]" />
             <span className="relative inline-flex h-[7px] w-[7px] rounded-full bg-green-700" />
           </span>
           <span>{t.banner.available}</span>
@@ -55,12 +55,10 @@ export default function Navbar() {
               onClick={(e) => handleNav(e, item.id)}
               className="nav-link text-ink hidden sm:inline"
             >
-              <span className="text-mute mr-1">[{item.num}]</span>
+              <span className="text-accent mr-1">[{item.num}]</span>
               {item.label}
             </a>
           ))}
-
-          <span className="text-rule select-none hidden sm:inline">·</span>
 
           <span className="flex items-center">
             {["en", "de"].map((l) => (
@@ -68,10 +66,10 @@ export default function Navbar() {
                 key={l}
                 type="button"
                 onClick={() => setLang(l)}
-                className={`bg-transparent border-none cursor-pointer font-mono text-[11px] tracking-[0.02em] transition-colors duration-200 ${
+                className={`relative before:absolute before:-inset-x-1.5 before:-inset-y-3 before:content-[''] bg-transparent border-none cursor-pointer font-mono text-xs tracking-[0.02em] transition-colors duration-200 ${
                   lang === l
                     ? "text-ink font-medium"
-                    : "text-mute hover:text-ink"
+                    : "text-mute hover:text-accent"
                 }`}
               >
                 [{l.toUpperCase()}]
@@ -79,6 +77,15 @@ export default function Navbar() {
             ))}
           </span>
         </nav>
+      </div>
+      {/* soft progressive blur under the fixed top bar: three stacked blur layers, each faded out sooner */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-full h-[34px]"
+      >
+        <i className="absolute inset-0 backdrop-blur-[1px] mask-b-from-0% mask-b-to-70%" />
+        <i className="absolute inset-0 backdrop-blur-[3px] mask-b-from-0% mask-b-to-45%" />
+        <i className="absolute inset-0 backdrop-blur-[6px] mask-b-from-0% mask-b-to-22%" />
       </div>
     </header>
   );

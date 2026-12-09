@@ -1,5 +1,5 @@
 import { ArrowDownIcon } from "@phosphor-icons/react";
-import Reveal from "../Reveal.jsx";
+import Reveal from "../motion/Reveal.jsx";
 import { useLang } from "../../i18n/LangContext.jsx";
 import { siteData } from "../../data/siteData.js";
 

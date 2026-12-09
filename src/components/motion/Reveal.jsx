@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { usePrefersReducedMotion } from "../../hooks/usePrefersReducedMotion.js";
 
 export default function Reveal({
   children,
@@ -11,9 +12,8 @@ export default function Reveal({
 }) {
   const ref = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
-  const prefersReduced =
-    typeof window !== "undefined" &&
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const [settled, setSettled] = useState(false);
+  const prefersReduced = usePrefersReducedMotion();
 
   useEffect(() => {
     if (prefersReduced) {
@@ -35,6 +35,7 @@ export default function Reveal({
           }
         } else if (!once) {
           setIsVisible(false);
+          setSettled(false);
         }
       },
       { threshold: amount },
@@ -60,10 +61,20 @@ export default function Reveal({
         opacity: isVisible ? 1 : 0,
         transform: getTransform(),
         transformOrigin: scaleX ? "left center" : undefined,
+        // reduced motion keeps a short fade but drops all movement
         transition: prefersReduced
-          ? "none"
-          : "opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1)",
-        willChange: "opacity, transform",
+          ? "opacity 0.2s ease"
+          : "opacity 0.45s var(--ease-out), transform 0.55s var(--ease-out)",
+        // only promote to a layer while the element is still animating in
+        willChange: isVisible && settled ? undefined : "opacity, transform",
+      }}
+      onTransitionEnd={(e) => {
+        if (
+          e.target === e.currentTarget &&
+          isVisible &&
+          (prefersReduced || e.propertyName === "transform")
+        )
+          setSettled(true);
       }}
     >
       {children}

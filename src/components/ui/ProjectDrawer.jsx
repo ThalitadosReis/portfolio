@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ArrowUpRightIcon, PlusIcon } from "@phosphor-icons/react";
-import Reveal from "../Reveal.jsx";
+import Reveal from "../motion/Reveal.jsx";
 
 export default function ProjectDrawer({ project, num }) {
   const [open, setOpen] = useState(false);
